@@ -343,6 +343,278 @@ h2 {
   flex: 0 0 auto;
 }
 
+.about-page .resume-grid,
+.about-page .about-section,
+.about-page .quiz-panel {
+  margin-bottom: 52px;
+}
+
+.about-page .about-section-heading {
+  max-width: 700px;
+  margin-bottom: 22px;
+}
+
+.about-page .about-section-heading h2 {
+  font-size: clamp(1.7rem, 4vw, 2rem);
+}
+
+.about-page .about-section-heading > p:last-child {
+  max-width: 680px;
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.about-page .skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 16px;
+}
+
+.about-page .skill-card {
+  width: 100%;
+  min-height: 220px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.about-page .skill-card:hover,
+.about-page .skill-card[aria-expanded="true"] {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.about-page .skill-card:focus-visible,
+.about-page .quiz-actions .button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.about-page .skill-card-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.about-page .skill-card-mark {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.about-page .skill-card-level {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.about-page .skill-card-name {
+  margin-top: 16px;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.about-page .skill-card-detail {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.about-page .skill-card-detail[hidden] {
+  display: none;
+}
+
+.about-page .skill-card-prompt {
+  margin-top: auto;
+  padding-top: 16px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.about-page .badge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.about-page .achievement-badge {
+  min-height: 140px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.about-page .badge-icon {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  font-size: 1.4rem;
+}
+
+.about-page .badge-status {
+  margin: 0 0 4px;
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.about-page .achievement-badge h3 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+
+.about-page .badge-description {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.about-page .quiz-panel {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.about-page .quiz-progress {
+  margin-bottom: 20px;
+}
+
+.about-page .quiz-progress-label {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.about-page .quiz-progress-label span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.about-page .quiz-progress-bar {
+  width: 100%;
+  height: 12px;
+  display: block;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  accent-color: var(--accent);
+}
+
+.about-page .quiz-progress-bar::-webkit-progress-bar {
+  border-radius: 999px;
+  background: var(--accent-soft);
+}
+
+.about-page .quiz-progress-bar::-webkit-progress-value {
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.about-page .quiz-progress-bar::-moz-progress-bar {
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.about-page .quiz-question {
+  min-width: 0;
+  margin: 0 0 14px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.about-page .quiz-question legend {
+  max-width: 100%;
+  padding: 0 4px;
+  font-weight: 700;
+}
+
+.about-page .quiz-options {
+  display: grid;
+  gap: 8px;
+}
+
+.about-page .quiz-option {
+  padding: 9px 11px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--page);
+  cursor: pointer;
+}
+
+.about-page .quiz-option:hover {
+  border-color: var(--accent);
+}
+
+.about-page .quiz-option input {
+  flex: 0 0 auto;
+  margin: 0.4em 0 0;
+  accent-color: var(--accent);
+}
+
+.about-page .quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.about-page .quiz-actions button {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.about-page .quiz-feedback {
+  min-height: 1.65em;
+  margin: 16px 0 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
 @media (max-width: 700px) {
   .header-inner {
     min-height: 70px;
@@ -379,6 +651,18 @@ h2 {
   .info-card,
   .project-card {
     min-height: auto;
+  }
+
+  .about-page .quiz-panel {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .about-page .quiz-progress-label {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2px;
   }
 }
 

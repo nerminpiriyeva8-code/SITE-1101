@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Learn about Narmin Piriyeva's Computer Engineering studies, education, and activities at ADA University.">
+  <meta name="description" content="Explore Narmin Piriyeva's education, interactive skill cards, achievements, and programming quiz.">
   <title>About | Narmin Piriyeva</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
@@ -21,34 +21,161 @@
     </div>
   </header>
 
-  <main class="page-shell">
+  <main class="page-shell about-page">
     <section class="page-heading">
       <p class="eyebrow">My background</p>
       <h1>About me</h1>
       <p>I am a Computer Engineering student at ADA University. I am currently learning programming and web development, including C, C++, HTML, CSS, and JavaScript.</p>
     </section>
 
-    <section class="content-grid" aria-label="Learning, education, and activities">
-      <article class="info-card">
-        <p class="card-label">What I'm learning</p>
-        <h2>Programming and Web Development</h2>
-        <p>I have been working with C and C++ in my programming courses. Recently, I started learning HTML, CSS, and JavaScript.</p>
-      </article>
-      <article class="info-card">
-        <p class="card-label">What I enjoy</p>
-        <h2>Learning Through Practice</h2>
-        <p>I enjoy solving programming problems and applying what I learn through practical work.</p>
-      </article>
+    <section class="content-grid resume-grid" aria-label="Education and activities">
       <article class="info-card">
         <p class="card-label">Academic background</p>
         <h2>Education</h2>
         <p>ADA University<br>Bachelor's Degree in Computer Engineering<br><br>Code Academy Graduate</p>
       </article>
       <article class="info-card">
-        <p class="card-label">Beyond the classroom</p>
+        <p class="card-label">Projects and events</p>
         <h2>Activities</h2>
         <p>Hour of Code (Hour of AI)<br>Logic Gates Project<br>Robotics Project</p>
       </article>
+    </section>
+
+    <section class="about-section" aria-labelledby="skills-heading">
+      <div class="about-section-heading">
+        <p class="eyebrow">Skill tree</p>
+        <h2 id="skills-heading">Skills I'm building</h2>
+        <p>I enjoy solving programming problems and learning through practical work. Select a card to explore what I'm learning.</p>
+      </div>
+      <div class="skill-grid">
+        <button class="skill-card" type="button" data-skill-card aria-expanded="false" aria-controls="skill-detail-c">
+          <span class="skill-card-top">
+            <span class="skill-card-mark" aria-hidden="true">C</span>
+            <span class="skill-card-level">Coursework</span>
+          </span>
+          <span class="skill-card-name">C</span>
+          <span class="skill-card-detail" id="skill-detail-c" data-skill-detail hidden>I have been working with C in my programming courses.</span>
+          <span class="skill-card-prompt" data-skill-prompt>Reveal details</span>
+        </button>
+        <button class="skill-card" type="button" data-skill-card aria-expanded="false" aria-controls="skill-detail-cpp">
+          <span class="skill-card-top">
+            <span class="skill-card-mark" aria-hidden="true">C++</span>
+            <span class="skill-card-level">Coursework</span>
+          </span>
+          <span class="skill-card-name">C++</span>
+          <span class="skill-card-detail" id="skill-detail-cpp" data-skill-detail hidden>I have been working with C++ in my programming courses.</span>
+          <span class="skill-card-prompt" data-skill-prompt>Reveal details</span>
+        </button>
+        <button class="skill-card" type="button" data-skill-card aria-expanded="false" aria-controls="skill-detail-html-css">
+          <span class="skill-card-top">
+            <span class="skill-card-mark" aria-hidden="true">&lt;/&gt;</span>
+            <span class="skill-card-level">Learning</span>
+          </span>
+          <span class="skill-card-name">HTML &amp; CSS</span>
+          <span class="skill-card-detail" id="skill-detail-html-css" data-skill-detail hidden>Recently, I started learning HTML and CSS for web development.</span>
+          <span class="skill-card-prompt" data-skill-prompt>Reveal details</span>
+        </button>
+        <button class="skill-card" type="button" data-skill-card aria-expanded="false" aria-controls="skill-detail-js">
+          <span class="skill-card-top">
+            <span class="skill-card-mark" aria-hidden="true">JS</span>
+            <span class="skill-card-level">Learning</span>
+          </span>
+          <span class="skill-card-name">JavaScript</span>
+          <span class="skill-card-detail" id="skill-detail-js" data-skill-detail hidden>Recently, I started learning JavaScript and exploring how it adds interactivity to websites.</span>
+          <span class="skill-card-prompt" data-skill-prompt>Reveal details</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="about-section" aria-labelledby="achievements-heading">
+      <div class="about-section-heading">
+        <p class="eyebrow">Milestones</p>
+        <h2 id="achievements-heading">Achievement badges</h2>
+      </div>
+      <div class="badge-grid">
+        <article class="achievement-badge">
+          <span class="badge-icon" aria-hidden="true">🎓</span>
+          <div>
+            <p class="badge-status">Unlocked</p>
+            <h3>Full Stack Graduate</h3>
+            <p class="badge-description">Graduated from Code Academy's Full Stack Development program.</p>
+          </div>
+        </article>
+        <article class="achievement-badge">
+          <span class="badge-icon" aria-hidden="true">🏅</span>
+          <div>
+            <p class="badge-status">Unlocked</p>
+            <h3>Hour of Code Organizer</h3>
+            <p class="badge-description">Our team organized an Hour of Code (Hour of AI) event for around 30 students in Oghuz.</p>
+          </div>
+        </article>
+        <article class="achievement-badge">
+          <span class="badge-icon" aria-hidden="true">⚡</span>
+          <div>
+            <p class="badge-status">Unlocked</p>
+            <h3>Logic Gates Builder</h3>
+            <p class="badge-description">Built NOT, AND, and OR gates on a breadboard and tried XOR with Team 69.</p>
+          </div>
+        </article>
+        <article class="achievement-badge">
+          <span class="badge-icon" aria-hidden="true">🤖</span>
+          <div>
+            <p class="badge-status">Unlocked</p>
+            <h3>Robotics Explorer</h3>
+            <p class="badge-description">Built a LEGO Mindstorms EV3 line-following robot using sensors and a PD controller.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quiz-panel" aria-labelledby="quiz-heading">
+      <div class="about-section-heading">
+        <p class="eyebrow">Bonus round</p>
+        <h2 id="quiz-heading">Programming quiz</h2>
+        <p>Try three quick questions about programming and your projects.</p>
+      </div>
+      <form data-programming-quiz>
+        <div class="quiz-progress">
+          <div class="quiz-progress-label">
+            <label for="quiz-progress">Quiz progress</label>
+            <span data-quiz-count>0 of 3 answered</span>
+          </div>
+          <progress class="quiz-progress-bar" id="quiz-progress" data-quiz-progress value="0" max="3">0 of 3</progress>
+        </div>
+
+        <fieldset class="quiz-question" data-quiz-question="q1" data-correct-answer="markup">
+          <legend>1. What does HTML primarily describe?</legend>
+          <div class="quiz-options">
+            <label class="quiz-option"><input type="radio" name="q1" value="markup" required> The structure and content of a web page</label>
+            <label class="quiz-option"><input type="radio" name="q1" value="styles"> The visual styling of a page</label>
+            <label class="quiz-option"><input type="radio" name="q1" value="database"> The database used by a website</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz-question" data-quiz-question="q2" data-correct-answer="xor">
+          <legend>2. Which gate outputs 1 only when its inputs are different?</legend>
+          <div class="quiz-options">
+            <label class="quiz-option"><input type="radio" name="q2" value="and" required> AND</label>
+            <label class="quiz-option"><input type="radio" name="q2" value="xor"> XOR</label>
+            <label class="quiz-option"><input type="radio" name="q2" value="or"> OR</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz-question" data-quiz-question="q3" data-correct-answer="colour-sensor">
+          <legend>3. Which sensor helps your EV3 robot detect the line's colour?</legend>
+          <div class="quiz-options">
+            <label class="quiz-option"><input type="radio" name="q3" value="gyro-sensor" required> Gyro sensor</label>
+            <label class="quiz-option"><input type="radio" name="q3" value="colour-sensor"> Colour sensor</label>
+            <label class="quiz-option"><input type="radio" name="q3" value="motor"> Motor</label>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <button class="button button-primary" type="submit">Check answers</button>
+          <button class="button button-secondary" type="reset">Try again</button>
+        </div>
+        <p class="quiz-feedback" data-quiz-feedback role="status" aria-live="polite"></p>
+      </form>
     </section>
 
     <section class="next-step">
