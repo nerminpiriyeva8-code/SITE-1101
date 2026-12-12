@@ -116,6 +116,17 @@ a:focus-visible {
   padding: 112px 0 88px;
 }
 
+.profile-photo {
+  display: block;
+  width: clamp(120px, 24vw, 180px);
+  height: clamp(120px, 24vw, 180px);
+  margin-bottom: 24px;
+  border: 3px solid var(--accent-soft);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
 .eyebrow,
 .card-label {
   margin: 0 0 12px;
